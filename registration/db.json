@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "46c9",
+      "user": "jayanth",
+      "email": "jay@gmail.com",
+      "password": "jay@123"
+    },
+    {
+      "id": "0dfd",
+      "user": "jay",
+      "email": "j@gamil.com",
+      "password": "11"
+    },
+    {
+      "id": "e78f",
+      "user": "jay",
+      "email": "j@gmail.com",
+      "password": "1234"
+    }
+  ]
+}

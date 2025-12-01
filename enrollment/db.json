@@ -1,0 +1,28 @@
+{
+  "user": [
+    {
+      "name": "jayanth",
+      "mail": "jayanth@gmail.com",
+      "phone": "9353416619",
+      "department": "CSE",
+      "course": "AIML",
+      "id": "5a07"
+    },
+    {
+      "name": "krishna",
+      "mail": "krishna@gmail.com",
+      "phone": "846465356",
+      "department": "ECE",
+      "course": "VLSI",
+      "id": "1a01"
+    },
+    {
+      "name": "harshith",
+      "mail": "harshith@gmail.com",
+      "phone": "9792645565",
+      "department": "ISE",
+      "course": "software Testing",
+      "id": "8d5a"
+    }
+  ]
+}
